@@ -1,11 +1,11 @@
 [Desktop Entry]
-Comment=Window decorations inspired by macos button indicators
-Name=GruvboxPlusDark
-X-KDE-PluginInfo-Author=
+Comment=Gruvbox Plus Dark window decorations inspired by macOS button indicators
+Name=Gruvbox Plus Dark
+X-KDE-PluginInfo-Author=SylEleuth
 X-KDE-PluginInfo-Category=Aurorae theme
 X-KDE-PluginInfo-Email=
 X-KDE-PluginInfo-EnabledByDefault=true
-X-KDE-PluginInfo-License=GPLv3
+X-KDE-PluginInfo-License=GPL-3.0
 X-KDE-PluginInfo-Name=GruvboxPlusDark
-X-KDE-PluginInfo-Version=0.1
-X-KDE-fallbackPackage=org.kde.breeze.desktop
+X-KDE-PluginInfo-Version=2.0
+X-KDE-PluginInfo-Website=https://github.com/SylEleuth/gruvbox-plus-kde

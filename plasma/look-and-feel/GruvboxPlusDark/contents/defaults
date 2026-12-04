@@ -1,5 +1,5 @@
 [kdeglobals][KDE]
-widgetStyle=breeze
+widgetStyle=Breeze
 
 [kdeglobals][General]
 ColorScheme=GruvboxPlusDark
@@ -22,3 +22,6 @@ LayoutName=thumbnail_grid
 [kwinrc][org.kde.kdecoration2]
 library=org.kde.kwin.aurorae
 theme=__aurorae__svg__GruvboxPlusDark
+
+[ksplashrc][KSplash]
+Theme=GruvboxPlusDark

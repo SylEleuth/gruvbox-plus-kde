@@ -1,18 +1,19 @@
 {
+    "KPackageStructure": "Plasma/Theme",
     "KPlugin": {
         "Authors": [
             {
-                "Name": "Eleuth"
+                "Name": "SylEleuth"
             }
         ],
         "Category": "",
-        "Description": "Gruvbox Plus Light Theme",
+        "Description": "Gruvbox Plus Light Plasma style",
         "EnabledByDefault": true,
         "Id": "GruvboxPlusLight",
-        "License": "GPLv3",
+        "License": "GPL-3.0",
         "Name": "Gruvbox Plus Light",
-        "Version": "1.2",
-        "Website": "https://github.com/SylEleuth/gruvbox-plus-icon-pack"
+        "Version": "2.0",
+        "Website": "https://github.com/SylEleuth/gruvbox-plus-kde"
     },
-    "X-Plasma-API": "5.0"
+    "X-Plasma-API-Minimum-Version": "6.0"
 }

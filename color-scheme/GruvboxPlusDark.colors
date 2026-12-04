@@ -111,7 +111,7 @@ ForegroundPositive=104,157,106
 ForegroundVisited=189,174,147
 
 [General]
-ColorScheme=Gruvbox
+ColorScheme=GruvboxPlusDark
 Name=GruvboxPlus Dark
 TitlebarIsAccentColored=false
 shadeSortColumn=false

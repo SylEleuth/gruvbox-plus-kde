@@ -110,12 +110,11 @@ ForegroundPositive=104,157,106
 ForegroundVisited=131,165,152
 
 [General]
-ColorScheme=GruvboxPlus
+ColorScheme=GruvboxPlusLight
 Name=GruvboxPlus Light
 shadeSortColumn=true
 
 [KDE]
-Contrast=2
 contrast=4
 frameContrast=0.2
 

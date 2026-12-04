@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "SylEleuth"
+            }
+        ],
+        "Category": "",
+        "Description": "Gruvbox Plus Light global theme (colors, Plasma style, window decorations, splash)",
+        "EnabledByDefault": true,
+        "Id": "GruvboxPlusLight",
+        "License": "GPL-3.0",
+        "Name": "Gruvbox Plus Light",
+        "Version": "2.0",
+        "Website": "https://github.com/SylEleuth/gruvbox-plus-kde"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

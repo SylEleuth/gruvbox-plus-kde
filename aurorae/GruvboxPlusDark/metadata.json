@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "KWin/Aurorae",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "SylEleuth"
+            }
+        ],
+        "Category": "Plasma 6 Window Decorations",
+        "Description": "Gruvbox Plus Dark window decorations inspired by macOS button indicators",
+        "EnabledByDefault": true,
+        "Id": "GruvboxPlusDark",
+        "License": "GPL-3.0",
+        "Name": "Gruvbox Plus Dark",
+        "Version": "2.0",
+        "Website": "https://github.com/SylEleuth/gruvbox-plus-kde"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
