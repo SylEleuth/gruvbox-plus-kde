@@ -53,13 +53,13 @@ ForegroundPositive=66,123,88
 ForegroundVisited=69,133,136
 
 [Colors:Selection]
-BackgroundAlternate=214,93,14
+BackgroundAlternate=254,128,25
 BackgroundNormal=254,128,25
 DecorationFocus=66,123,88
 DecorationHover=142,192,124
 ForegroundActive=235,219,178
 ForegroundInactive=213,196,161
-ForegroundLink=214,93,14
+ForegroundLink=254,128,25
 ForegroundNegative=204,36,29
 ForegroundNeutral=7,102,120
 ForegroundNormal=235,219,178
@@ -103,7 +103,7 @@ ForegroundActive=184,187,38
 ForegroundInactive=168,153,132
 ForegroundLink=142,192,124
 ForegroundNegative=218,68,83
-ForegroundNeutral=214,93,14
+ForegroundNeutral=254,128,25
 ForegroundNormal=235,219,178
 ForegroundPositive=39,174,96
 ForegroundVisited=127,140,141
